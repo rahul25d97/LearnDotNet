@@ -1,0 +1,35 @@
+﻿
+Filtering
+Where(): Filters a sequence of values based on a specified condition.
+OfType<TResult>(): Filters elements of a specific type from a collection of mixed types. 
+
+Projection
+Select(): Projects each element of a sequence into a new form or shape. This is used to transform input elements into output elements. 
+
+Ordering
+OrderBy() / OrderByDescending(): Sorts the elements of a sequence in ascending or descending order.
+ThenBy() / ThenByDescending(): Used to perform a secondary sort condition after a primary OrderBy. 
+
+Grouping
+GroupBy(): Groups the elements of a sequence based on a specified key selector function. 
+
+Aggregation
+Count() / LongCount(): Returns the number of elements in a sequence.
+Sum() / Min() / Max() / Average(): Computes the sum, minimum, maximum, or average of numeric values in a sequence. 
+
+Element Operations
+First() / FirstOrDefault(): Returns the first element of a sequence. FirstOrDefault() returns a default value if the sequence is empty.
+Single() / SingleOrDefault(): Returns the only element in a sequence, and throws an exception if the sequence contains more than one element or is empty (for Single()). 
+
+Quantifiers
+Any(): Checks if any element in a sequence satisfies a condition.
+All(): Checks if all elements in a sequence satisfy a condition.
+Contains(): Checks whether a sequence contains a specified element. 
+
+Concatenation/Set Operations
+Join(): Correlates elements of two sequences based on matching keys.
+Union() / Intersect() / Except(): Performs set operations like union, intersection, and difference on two sequences. 
+
+Conversion/Generation
+ToList() / ToArray() / ToDictionary(): Materializes the results of a query into a List<T>, Array, or Dictionary<TKey, TValue>.
+Range(): Generates a sequence of integers within a specified range. 
